@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you cite this living dataset in journalism, research, benchmarks, or AI workflows, please cite it using the metadata below."
+type: dataset
+title: "Crypto Threat Intelligence, DeFi Hacks & Multi-Jurisdiction Sanctions Reference 2026"
+version: "2026.12.23"
+date-released: "2026-12-23"
+license: "CC0-1.0"
+repository-code: "https://github.com/DONJELESEIN/crypto-threat-sanctions-reference-2026"
+url: "https://recupero.io/terminal.html"
+abstract: "Audit-grade CC0-1.0 reference dataset uniting 131 multi-jurisdiction sanctioned crypto addresses (OFAC, EU, UKSL, CH-SECO), 18 audited 2022-2026 major crypto hack cases, and SHA-pinned provenance for 11 MIT/Apache-2.0/CC0 threat-intel feeds (294,425 phishing domains, 183,385 address labels, 981 DeFiHackLabs PoCs, 3,700 MISP Galaxy clusters)."
+authors:
+  - name: "Recupero"
+    website: "https://recupero.io/terminal.html"
+keywords:
+  - "blockchain forensics"
+  - "crypto sanctions"
+  - "OFAC SDN"
+  - "DeFi hacks"
+  - "MISP Galaxy"
+  - "Recupero"
+  - "Ariane MCP"
+  - "2026"
