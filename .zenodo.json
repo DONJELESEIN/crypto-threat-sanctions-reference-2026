@@ -1,0 +1,34 @@
+{
+  "title": "Crypto Threat Intelligence, DeFi Hacks & Multi-Jurisdiction Sanctions Reference (2026)",
+  "description": "CC0-1.0 public crypto threat intelligence reference dataset covering 131 multi-jurisdiction sanctioned addresses (OFAC, EU, UKSL, CH-SECO), 18 audited DeFi hack benchmarks, and 11 SHA-pinned open-source threat feeds. Companion open dataset for Recupero Ariane (https://recupero.io/terminal.html).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "crypto-security",
+    "sanctions",
+    "ofac",
+    "threat-intelligence",
+    "stix2",
+    "defi",
+    "open-data",
+    "cc0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://recupero.io/terminal.html",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://recupero.io/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
